@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Estados financieros por empresa y corte",
+  "properties": {
+    "resultados": {
+      "type": "string",
+      "title": "Estados financieros",
+      "description": "Una fila por empresa y corte, con balance, resultados, flujos e indicadores.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}

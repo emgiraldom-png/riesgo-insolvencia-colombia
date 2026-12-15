@@ -1,6 +1,6 @@
 {
   "actorSpecification": 1,
-  "name": "estados-financieros-empresas-colombia",
+  "name": "estados-financieros-colombia",
   "title": "Estados financieros de empresas colombianas (Supersociedades)",
   "description": "Consulta por NIT los estados financieros públicos que las empresas reportan a la Superintendencia de Sociedades: balance, resultados, flujos de efectivo e indicadores, por año.",
   "version": "0.1",
@@ -13,10 +13,27 @@
       "views": {
         "overview": {
           "title": "Resumen",
-          "transformation": {"fields": ["nit", "nombre", "corte", "puntoEntrada", "activo", "pasivo", "patrimonio", "ingresos", "utilidad", "endeudamiento", "estado"]},
-          "display": {"component": "table"}
+          "transformation": {
+            "fields": [
+              "nit",
+              "nombre",
+              "corte",
+              "puntoEntrada",
+              "activo",
+              "pasivo",
+              "patrimonio",
+              "ingresos",
+              "utilidad",
+              "endeudamiento",
+              "estado"
+            ]
+          },
+          "display": {
+            "component": "table"
+          }
         }
       }
     }
-  }
+  },
+  "output": "./output_schema.json"
 }
