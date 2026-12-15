@@ -1,0 +1,22 @@
+{
+  "_nota": "Nombres de columna de los archivos reales. Se ajustan UNA vez al abrir el primer archivo del SIIS y la base de insolvencia. Cada lista son alternativas; se usa la primera que exista.",
+  "estados": {
+    "nit": ["NIT", "Nit", "nit"],
+    "razon_social": ["Razón social de la sociedad", "RAZON SOCIAL", "Razon Social"],
+    "ciiu": ["Clasificación Industrial Internacional Uniforme Versión 4 A.C (CIIU)", "CIIU", "ciiu"],
+    "activo_corriente": ["Activos corrientes totales", "ACTIVO CORRIENTE", "Total activos corrientes"],
+    "activo_total": ["Total de activos", "TOTAL ACTIVOS", "Activos totales"],
+    "pasivo_corriente": ["Pasivos corrientes totales", "PASIVO CORRIENTE", "Total pasivos corrientes"],
+    "pasivo_total": ["Total pasivos", "TOTAL PASIVOS", "Pasivos totales"],
+    "patrimonio": ["Patrimonio total", "TOTAL PATRIMONIO", "Total patrimonio"],
+    "ingresos": ["Ingresos de actividades ordinarias", "INGRESOS OPERACIONALES", "Ingresos ordinarios"],
+    "utilidad_operacional": ["Ganancia (pérdida) por actividades de operación", "UTILIDAD OPERACIONAL"],
+    "utilidad_neta": ["Ganancia (pérdida)", "UTILIDAD NETA", "Resultado del periodo"],
+    "efectivo": ["Efectivo y equivalentes al efectivo", "EFECTIVO"]
+  },
+  "insolvencia": {
+    "nit": ["NIT", "Nit", "nit"],
+    "fecha": ["FECHA DE ADMISIÓN", "FECHA ADMISION", "Fecha de admisión", "FECHA INICIO"],
+    "proceso": ["TIPO DE PROCESO", "PROCESO", "Tipo de proceso"]
+  }
+}

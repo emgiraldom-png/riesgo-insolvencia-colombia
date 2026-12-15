@@ -1,0 +1,51 @@
+{
+  "corte_prueba": 2023,
+  "horizonte": 2,
+  "variables": [
+    "razon_corriente",
+    "endeudamiento",
+    "endeudamiento_cp",
+    "margen_operacional",
+    "margen_neto",
+    "roa",
+    "rotacion_activos",
+    "efectivo_sobre_activo",
+    "patrimonio_negativo",
+    "crec_ingresos",
+    "cambio_endeudamiento",
+    "log_activos"
+  ],
+  "anios_entrenamiento": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+  ],
+  "anios_prueba": [
+    2023,
+    2024
+  ],
+  "modelos": {
+    "logistica": {
+      "n": 50832,
+      "positivos": 589,
+      "pr_auc": 0.048330224717304957,
+      "roc_auc": 0.8136340238731784,
+      "base_rate": 0.011587189172175008,
+      "recall_top10": 0.3870967741935484,
+      "precision_top10": 0.04485540035412158
+    },
+    "gradient_boosting": {
+      "n": 50832,
+      "positivos": 589,
+      "pr_auc": 0.12226755820075585,
+      "roc_auc": 0.8778414156773632,
+      "base_rate": 0.011587189172175008,
+      "recall_top10": 0.6129032258064516,
+      "precision_top10": 0.07102105056069251
+    }
+  }
+}
