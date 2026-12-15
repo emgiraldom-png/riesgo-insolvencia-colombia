@@ -1,0 +1,28 @@
+{
+  "title": "Consulta de estados financieros por NIT",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "nits": {
+      "title": "NIT de las empresas",
+      "type": "array",
+      "description": "NIT sin dígito de verificación, por ejemplo 860005224. Se aceptan puntos y guion; se limpian solos.",
+      "editor": "stringList",
+      "prefill": ["860005224"]
+    },
+    "soloCierreAnual": {
+      "title": "Solo cortes al 31 de diciembre",
+      "type": "boolean",
+      "description": "Si está activo, omite los cortes intermedios (marzo, junio, septiembre).",
+      "default": true
+    },
+    "puntosEntrada": {
+      "title": "Tipos de estado financiero",
+      "type": "array",
+      "description": "Vacío = todos. Valores posibles: Plenas-Individuales, Plenas-Separados, Plenas-Consolidados, Pymes-Individuales, Pymes-Separados.",
+      "editor": "stringList",
+      "default": []
+    }
+  },
+  "required": ["nits"]
+}
